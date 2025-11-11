@@ -1,0 +1,444 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Amazon clone </title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+
+<style>
+  .second-nav{
+    background-color:  rgb(43, 54, 117);
+    color: white;
+    
+  }
+  .btn-warning{
+    width: 250px;
+    border-radius: 1000px;
+  }
+</style>
+
+  </head>
+  <body>
+  
+<nav class="navbar bg-dark border-bottom border-body" data-bs-theme="dark">
+<nav class="navbar navbar-expand-lg bg-body-dark">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">
+        <img width="100px" src="https://wildfiresocial.com/wp-content/uploads/2019/01/amazon-logo-white._cb1509666198_.png" alt="">
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link " aria-current="page" href="#">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-geo-alt" viewBox="0 0 16 16">
+  <path d="M12.166 8.94c-.524 1.062-1.234 2.12-1.96 3.07A32 32 0 0 1 8 14.58a32 32 0 0 1-2.206-2.57c-.726-.95-1.436-2.008-1.96-3.07C3.304 7.867 3 6.862 3 6a5 5 0 0 1 10 0c0 .862-.305 1.867-.834 2.94M8 16s6-5.686 6-10A6 6 0 0 0 2 6c0 4.314 6 10 6 10"/>
+  <path d="M8 8a2 2 0 1 1 0-4 2 2 0 0 1 0 4m0 1a3 3 0 1 0 0-6 3 3 0 0 0 0 6"/>
+</svg> &nbsp; <b>Update location</b>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">
+              <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#"> 
+          EN
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Account & Lists</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Returns and Orders </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-cart3" viewBox="0 0 16 16">
+  <path d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .49.598l-1 5a.5.5 0 0 1-.465.401l-9.397.472L4.415 11H13a.5.5 0 0 1 0 1H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5M3.102 4l.84 4.479 9.144-.459L13.89 4zM5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4m7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4m-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2m7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2"/>
+</svg> &nbsp; <b>Cart</b>
+          </a>
+        </li>
+     
+      </ul>
+    </div>
+  </div>
+</nav>
+</nav>
+<div class="d-flex flex-row mb-3 second-nav container flex-wrap">
+  <div class="p-2">All</div>
+  <div class="p-2">Amazon Haul</div>
+  <div class="p-2">Medical care</div>
+  <div class="p-2">Luxury </div>
+  <div class="p-2">Best Seller</div>
+  <div class="p-2">Books</div>
+  <div class="p-2">Amazon Basices</div>
+  <div class="p-2">New Releases</div>
+  <div class="p-2">Reistry</div>
+  <div class="p-2">Today Deals</div>
+  <div class="p-2">Gifts card</div>
+  <div class="p-2">Smart Home</div>
+  <div class="p-2">Prime</div>
+  <div class="p-2">Groceries</div>
+  <div class="p-2">Customer Service</div>
+</div>
+
+<div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="./img 1.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="./img 2.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="./img3.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="./img4.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="./img5.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="./img6.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="./img7.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="./img8.jpg" class="d-block w-100" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+<div class="card-group">
+  <!-- 1st card -->
+   
+  <div class="card">
+   
+    <h5 class="card-title">Shop iconic pre-loved pieces</h5>
+    <div class="card-body">
+<div class="row row-cols-1 row-cols-md-2 g-4">
+  <div class="col">
+    <div class="card">
+      <img src="./GRAY 2 SHOES.webp" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">SHOP QC SHOES</h5>
+       
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img src="./BLACK SHOES.webp" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">SHOP ADDIAS SHOES</h5>
+        
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img src="./BALL.webp" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">SHOP BALL SHOES</h5>
+      
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img src="./NIKE.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">SHOP NIKE SHOES</h5>
+        
+      </div>
+    </div>
+  </div>
+</div>
+     
+    </div>
+  </div>
+
+<!-- 2nd card -->
+  <div class="card">
+   
+    <h5 class="card-title">Premium fall fashion</h5>
+    <div class="card-body">
+<div class="row row-cols-1 row-cols-md-2 g-4">
+  <div class="col">
+    <div class="card">
+      <img src="./BLUE.webp" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">FANCY JACKETS</h5>
+        
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img src="./ORANGE.webp" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">REGULAR JACKETS</h5>
+        
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img src="./BLACK JACKET.webp" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">LEATHER JACKETS</h5>
+        
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img src="./GREEN.avif" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">MEN JACKETS</h5>
+      
+      </div>
+    </div>
+  </div>
+</div>
+     
+    </div>
+  </div>
+
+  <!-- 3rd card -->
+ <div class="card">
+   
+    <h5 class="card-title"> Women's veryday fashion</h5>
+    <div class="card-body">
+<div class="row row-cols-1 row-cols-md-2 g-4">
+  <div class="col">
+    <div class="card">
+      <img src="./gap.avif" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">SHOP COMFORT</h5>
+        
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img src="./DRESS.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">SHOP NICE DRESSES </h5>
+       
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img src="./GREEEN WOMEN.webp" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">GET DRESSES</h5>
+        
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img src="./GRAY FIT.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">SHOP CASUAL CLOTHES</h5>
+       
+      </div>
+    </div>
+  </div>
+</div>
+     
+    </div>
+  </div>
+
+  <!-- 4th card -->
+    <div class="card">
+   
+    <h5 class="card-title">deals for tech</h5>
+    <div class="card-body">
+<div class="row row-cols-1 row-cols-md-2 g-4">
+  <div class="col">
+    <div class="card">
+      <img src="./phone.webp" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">shop for phones</h5>
+       
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img src="./laptop.webp" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">shop for computers</h5>
+      
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img src="./ps5.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title"> shop for gaming stuff</h5>
+        
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img src="./robot.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">shop for robot</h5>
+     
+      </div>
+    </div>
+  </div>
+</div>
+     
+    </div>
+  </div>
+</div>
+
+<div class="d-flex flex-row mb-3 container flex-wrap">
+  <div class="p-2">
+    <img src="https://custombranding.com/cdn/shop/products/OWAL-DB24_very-very-dark.png?v=1748031442" width="150px" alt="">
+  </div>
+  <div class="p-2">
+    <img src="https://cdn11.bigcommerce.com/s-rejby4tfjq/images/stencil/1000x667/products/14856/75737/37911-MAI-SHOW-Bugatti-Bolide-124-MTC-Box__11692.1726778001.jpg?c=1" width="150px" alt="">
+    
+  </div>
+ 
+  <div class="p-2">
+    <img src="https://m.media-amazon.com/images/I/813gSrd4K2L._AC_UF894,1000_QL80_.jpg" width="150px" alt="">
+    
+  </div>
+ 
+  <div class="p-2">
+    <img src="https://media.istockphoto.com/id/177864244/photo/sports-equipment.jpg?s=612x612&w=0&k=20&c=giZSHE3tqXuE0I5DgoaD-YvdDy3EQnctCDMElezDRvY=" width="150px" alt="">
+    
+  </div>
+ 
+  <div class="p-2">
+    <img src="https://www.peroz.com.au/cdn/shop/collections/Tech-Gadgets-and-Accessories-PEROZ-Australia.jpg?v=1668927883" width="150px" alt="">
+    
+  </div>
+ 
+  <div class="p-2">
+    <img src="https://owp.klarna.com/product/232x232/3209536703/Temu-Black-Blue-5-Seats-Car-Seat-Covers.jpg?ph=true" width="150px" alt="">
+    
+  </div>
+ 
+  <div class="p-2"> 
+    <img src="https://ss7.vzw.com/is/image/VerizonWireless/zag700520939-v-iset" width="150px" alt=""> 
+ </div>
+  <div class="p-2"> 
+    <img src="https://thumbs.dreamstime.com/b/school-doodle-hand-drawing-styles-school-stuff-96935210.jpg" width="150px" alt=""> 
+ </div>
+  <div class="p-2"> 
+    <img src="https://cdn11.bigcommerce.com/s-r5k51kqrix/images/stencil/1280x1280/products/3021/10328/roadway-r750-electric-bike__49608.1726741120.jpg?c=1?imbypass=on" width="150px" alt=""> 
+ </div>
+  <div class="p-2"> 
+    <img src="https://m.media-amazon.com/images/I/71-NL4IVH8L._AC_UF894,1000_QL80_.jpg" width="150px" alt=""> 
+ </div>
+  <div class="p-2"> 
+    <img src="https://warmies.com/cdn/shop/products/CP-LLA-1-Pink-Llama--_1_-Crop_e2fcbe1a-1ac7-42ef-8362-b54847a8df16_450x450.jpg?v=1762199930" width="150px" alt=""> 
+ </div>
+
+
+ </div>
+
+
+ <!-- Footer -->
+  <section class="bg-light py-5 text-center">
+<h2 class="fw-bold">See personalized recommendations</h2>
+<div class=" gap-2 col-6 mx-auto">
+  <button class="btn btn-warning" type="button">Sign in </button>
+</div>
+  </section>
+
+
+<section class="bg-dark py-5 text-white p-3">
+<div class="d-flex flex-row mb-3 justify-content-around flex-wrap">
+  <div class="p-2 ">
+    <div class="d-flex flex-column mb-3">
+  <div class="p-2"><b>Get to know us </b> </div>
+  <div class="p-2"> Careers </div>
+  <div class="p-2"> Amazon Newssletter </div>
+  <div class="p-2"> About Amazon</div>
+  <div class="p-2">Accessibility</div>
+  <div class="p-2">Amazon Science </div>
+</div>
+  </div>
+  <!-- col2 -->
+  <div class="p-2  ">
+     <div class="d-flex flex-column mb-3">
+  <div class="p-2" ><b>Make Money with us </b> </div>
+  <div class="p-2"> Sell on Amazon </div>
+  <div class="p-2"> Sell apps on Amazon </div>
+  <div class="p-2"> Suupply to Amazon</div>
+  <div class="p-2"> Protect & build your brand</div>
+  <div class="p-2"> Adertise Your products</div>
+</div>
+  </div>
+
+
+  <!-- col3 -->
+
+  <div class="p-2  ">
+
+     <div class="d-flex flex-column mb-3">
+  <div class="p-2" ><b> Amazon Payment Products</b> </div>
+  <div class="p-2"> Amazon Visa</div>
+  <div class="p-2"> Amazon Stone card </div>
+  <div class="p-2">  Amazon Secured card </div>
+  <div class="p-2"> Protect & build your brand</div>
+  <div class="p-2"> Adertise Your products</div>
+</div>
+  </div>
+
+
+
+
+
+  <!-- col4 -->
+
+  <div class="p-2 ">
+      <div class="d-flex flex-column mb-3">
+  <div class="p-2" ><b> Let us help you</b> </div>
+  <div class="p-2"> Your account </div>
+  <div class="p-2"> Your Orders </div>
+  <div class="p-2">  Shipping Rates & policies </div>
+  <div class="p-2"> Amazon Prime</div>
+  <div class="p-2"> Adert</div>
+</div>
+  </div>
+</div>
+</section>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>
